@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body id="top">
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#top" class="logo">My Portfolio</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <!-- Hero -->
+    <section class="hero fade-in">
+      <div class="hero-text">
+        <h1 class="hero-greeting">Hi, I am</h1>
+        <p class="hero-role">Full Stack Developer</p>
+        <p class="hero-tagline">Building modern web applications with MERN stack.</p>
+      </div>
+
+      <div class="hero-avatar" aria-hidden="true">
+        <svg viewBox="0 0 240 240" class="avatar-img" role="img" aria-label="Profile avatar">
+          <circle cx="120" cy="120" r="118" fill="#cbe0f9" />
+          <circle cx="136" cy="108" r="96" fill="#b7d5f7" opacity="0.65" />
+          <!-- Suit & Shoulders -->
+          <path d="M44 218 C54 166, 90 150, 120 150 C150 150, 186 166, 196 218 Z" fill="#2c4975" />
+          <!-- Shirt -->
+          <polygon points="98,154 142,154 120,206" fill="#ffffff" />
+          <!-- Tie -->
+          <polygon points="116,162 124,162 127,198 120,210 113,198" fill="#eb745c" />
+          <!-- Neck -->
+          <rect x="106" y="124" width="28" height="32" rx="8" fill="#f1bfa1" />
+          <!-- Head -->
+          <ellipse cx="120" cy="96" rx="34" ry="38" fill="#f6ccb2" />
+          <!-- Hair -->
+          <path d="M86 88 C86 52, 154 52, 154 88 C144 72, 96 72, 86 88 Z" fill="#182232" />
+        </svg>
+      </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="section fade-in">
+      <h2 class="section-heading">About Me</h2>
+      <p class="about-copy">
+        Hello! My name is John Doe, and I am currently learning web development. This is my first
+        portfolio website where I showcase my passion for creating interactive and responsive web
+        pages. I am a student at KR Mangalam University, pursuing a B.Tech degree, and I am deeply
+        interested in technology and coding. I love exploring new skills every day, and I always aim
+        to improve my knowledge in the field of web development. With a hardworking and consistent
+        mindset, I am determined to grow as a developer and build creative projects that make a
+        real impact.
+      </p>
+    </section>
+
+    <!-- My Skills -->
+    <section id="skills" class="section fade-in">
+      <h2 class="section-heading">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>HTML</h3>
+          <p>Beginner</p>
+        </div>
+        <div class="skill-card">
+          <h3>CSS</h3>
+          <p>Beginner</p>
+        </div>
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Learning</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Projects -->
+    <section id="projects" class="section fade-in">
+      <h2 class="section-heading">My Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h3>Simple Webpage</h3>
+          <p>•  A clean webpage built with basic HTML for structure and CSS for styling.
+</p>
+        </article>
+        <article class="project-card">
+          <h3>HTML & CSS Starter Page</h3>
+          <p>•  My first web project featuring a simple layout and basic styling using HTML and CSS.
+</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Me -->
+    <section id="contact" class="section fade-in">
+      <h2 class="section-heading">Contact Me</h2>
+      <form class="contact-card" action="#" method="post">
+        <div class="field">
+          <label for="name">Name:</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Email:</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" required />
+        </div>
+
+        <div class="field">
+          <label for="message">Message:</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="4"
+            placeholder="write your message"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 John Doe. All rights reserved.</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <a href="#top" class="back-to-top">&uarr; Back to Top</a>
+</body>
+</html>
